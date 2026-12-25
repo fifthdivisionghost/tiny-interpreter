@@ -1,0 +1,8 @@
+# Multiply 1 x 2 x 3 x 4 x 5
+set n 1
+set total 1
+label again
+mul total n
+print n total
+add n 1
+if n < 6 goto again
